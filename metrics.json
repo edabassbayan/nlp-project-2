@@ -1,0 +1,38 @@
+{
+  "scores": [
+    {
+      "temperature": 0.1,
+      "sentence_count": 100,
+      "BLEU": 19.544966639433138,
+      "METEOR": 48.15490405984866,
+      "chrF": 39.98241431140735
+    },
+    {
+      "temperature": 0.7,
+      "sentence_count": 100,
+      "BLEU": 17.021103171062073,
+      "METEOR": 45.815986327299434,
+      "chrF": 37.8894446027606
+    },
+    {
+      "temperature": 1.2,
+      "sentence_count": 100,
+      "BLEU": 12.16629434118497,
+      "METEOR": 41.51387369895952,
+      "chrF": 34.399547406562974
+    }
+  ],
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "meteor_settings": {
+    "nltk_version": "3.10.4",
+    "tokenizer": "TreebankWordTokenizer",
+    "lowercase": true,
+    "stemmer": "PorterStemmer",
+    "synonyms": "English WordNet",
+    "alpha": 0.9,
+    "beta": 3.0,
+    "gamma": 0.5,
+    "aggregation": "mean of sentence scores multiplied by 100"
+  }
+}

@@ -1,0 +1,301 @@
+﻿id,temperature,source_tr,reference_en,translation
+1,0.1,11 saniyede 100 metre koştu.,He ran 100 meters in 11 seconds flat.,"In 11 seconds, he ran 100 meters."
+2,0.1,Allah aşkına o nedir?,What on earth is it?,To what does love belong to Allah?
+3,0.1,Burada park edebilir miyim?,Can I park here?,Can I bring a picnic here?
+4,0.1,Tom'un yeni kız arkadaşı oldukça çekicidir.,Tom's new girlfriend is quite attractive.,Tom is quite attached to his new boyfriend.
+5,0.1,Bir karar vermem lazım.,I need to make a decision.,I must make a decision.
+6,0.1,Boston'u da ziyaret ettim.,"I've visited Boston, too.",I have also visited Boston.
+7,0.1,Tom Mary'nin mutlu olduğunu söyledi.,Tom said Mary was happy.,Tom said Mary was happy.
+8,0.1,Kilo aldın.,You've put on weight.,I bought a kilo.
+9,0.1,"Tom Jackson, 2013'te yeniden belediye başkanı seçildi.",Tom Jackson was re-elected mayor in 2013.,Tom Jackson was elected as the new mayor in 2decade's past.
+10,0.1,Şiiri tekrar oku.,Read the poem again.,Read it again.
+11,0.1,Tom nereye park etmesi gerektiğini bilmiyor.,Tom doesn't know where he should park.,Tom doesn't know that he's going to the park.
+12,0.1,Tom bana bir Kanadalı ile evli olduğunu söyledi.,Tom told me he was married to a Canadian.,Tom told me that he was married to a Turkish man.
+13,0.1,"Dışarıda hava soğuk olduğu için, paltonu giysen iyi olur.","Since it's cold outside, you'd better put your overcoat on.","Due to the cold outside, the sweater is good."
+14,0.1,Tom on üç gün hastaneye yatırıldı.,Tom was hospitalized for 13 days.,Tom has been admitted to the hospital three times.
+15,0.1,Biz henüz güvende değiliz.,We're not safe yet.,We are not yet defenseless.
+16,0.1,Birkaç saat içinde orada olacağım.,I'll be there in a couple of hours.,I will be somewhere within the next hour.
+17,0.1,Mükemmel olduğumu asla söylemedim.,I never claimed I was perfect.,I didn't say anything different.
+18,0.1,Bu müstehcen.,This is obscene.,This masterpiece.
+19,0.1,Oldukça yeni.,It's pretty new.,Not very new.
+20,0.1,O ne kadar mükemmel?,How perfect is that?,How much is that?
+21,0.1,Tom baygınlık hissetmeye başladı.,Tom began to feel faint.,Tom felt a sense of suspicion.
+22,0.1,Tom'la tokalaşmış mıydın?,Did you shake Tom's hand?,Did you also get drunk?
+23,0.1,Tom neredeyse hiç çikolata almaz.,Tom almost never buys chocolate.,Tom barely touched the chocolate.
+24,0.1,Tom şimdi tamamen farklı görünüyor.,Tom looks completely different now.,Tom looks completely different now.
+25,0.1,Sana ödeme yapamam.,I can't pay you.,I don't have the money to give.
+26,0.1,Bu paketin kimden olduğunu merak ediyorum.,I wonder who this package is from.,I am curious about who sent this package.
+27,0.1,Benimle oynuyor musun?,Are you playing with me?,Do you want to play with me?
+28,0.1,Yapmak istediğim son şey sana zarar vermek.,The last thing I want to do is hurt you.,I wanted to do something to harm you.
+29,0.1,Avcı silaha cephane koydu.,The hunter put ammunition in the gun.,The hawk is perched on the branch.
+30,0.1,Tom Mary'nin hayal kırıklığına uğramış gibi göründüğünü söyledi.,Tom said that Mary seemed disappointed.,Tom expressed his admiration for Mary's eyes.
+31,0.1,"Tom, anahtarları masanın üzerine attı.",Tom tossed the keys on the table.,Tom threw the keys onto the table.
+32,0.1,Bu fikir hiç aklıma yatmıyor.,I don't like that idea at all.,This idea has no depth.
+33,0.1,"Tom, Mary'nin şoförüdür.",Tom is Mary's chauffeur.,Tom drives Mary's car.
+34,0.1,Görünüşe göre Tom hala hayatta.,"Apparently, Tom is still alive.","According to his appearance, Tom is still alive."
+35,0.1,Tom'a bunu yapamadığımı söyledim.,I told Tom that I couldn't do that.,I said I couldn't do this to Tom.
+36,0.1,Yarın eve döneceğim.,I'll return home tomorrow.,I will go out on Friday night.
+37,0.1,Avrupa'da bir sürü farklı insan var.,There are a lot of different people in Europe.,There is a different person in Europe.
+38,0.1,Tom bana Mary'nin alaycı olduğunu düşündüğünü söyledi.,Tom told me that he thought Mary was being sarcastic.,Tom told me that Mary was joking.
+39,0.1,Eve geri git.,Go back home.,Go back to bed.
+40,0.1,Buna inanan tek kişi Tom değildi.,Tom wasn't the only one who believed that.,"To the person who bought this, Tom was not alone."
+41,0.1,Bence hem Tom hem de Mary askıya alındı.,I think both Tom and Mary have been suspended.,Both Tom and Mary bought a cart.
+42,0.1,Tom daha iyi görünüyor.,Tom is looking better.,Tom looks better.
+43,0.1,Tom her yemekten sonra dişlerini fırçalar.,Tom brushes his teeth after every meal.,Tom brushes his teeth after every meal.
+44,0.1,Ben her sabah duş alırım.,I take a shower every morning.,I have a shower every morning.
+45,0.1,Hala Boston'da çalışıyor musun?,Do you still work in Boston?,Are you working in Boston right now?
+46,0.1,Bütün öğleden sonra dışarıda olacağım.,I'll be out all afternoon.,I will have to go outside after I finish my work.
+47,0.1,Çocuk orada.,The boy is over there.,The child is there.
+48,0.1,Beni fark ettiğin için teşekkür ederim.,Thank you for seeing me.,Thank you for noticing.
+49,0.1,Ben her zaman çayıma bir kaşık dolusu bal eklerim.,I always add a spoonful of honey to my tea.,"Every time I drink tea, I always use a spoon."
+50,0.1,"Evet, aslında öyle söyledi.","Yes, he actually said that.","Yes, that's what he said."
+51,0.1,Ekibimiz şaşırtıcı.,Our team is amazing.,Our team is challenged.
+52,0.1,O iyi bir doktor.,He is a good doctor.,A good doctor.
+53,0.1,O soruları nazikçe cevapladı.,He kindly answered questions.,He answered the questions naively.
+54,0.1,O günü hatırlıyorum.,I remember that day.,I am remembering today.
+55,0.1,Toplantı bir saat sürdü.,The meeting lasted one hour.,The meeting lasted an hour.
+56,0.1,"Bazı idealler uğrunda ölmeye değer, değil mi, Tom?","Some ideals are worth dying for, aren't they, Tom?","""Don't some of these ideas even have value, Tom?"""
+57,0.1,Bir yüzme kulübüne üyeyim.,I belong to a swimming club.,I have feelings for a water polo team.
+58,0.1,Tom Mary'nin gerçekten sıkışmış olduğunu düşünüyor.,Tom thinks Mary is really stuck up.,Tom is aware that he is really getting cold.
+59,0.1,Sanki sıcaklamış gibi görünüyorsun.,You look like you're hot.,You look like you're sweating.
+60,0.1,"Eğer bir hata bulursan, lütfen bir yorum bırak.","If you find a mistake, please leave a comment.","If you find a mistake, please leave a comment."
+61,0.1,"Tamam, bana şans dileyin.","OK, wish me luck.","Well done, now it's your turn to catch up."
+62,0.1,Bu kazaktan hoşlanıyorum. Sanırım onu satın alacağım.,I like this sweater. I think I'll buy it.,I love this guy. I'm going to buy it from him.
+63,0.1,Sanırım birbirimize yardım edebiliriz.,I think we can help each other.,I am willing to help among people.
+64,0.1,Adam çocuğu elinden tuttu.,The man took the boy by the hand.,Adam caught the dog.
+65,0.1,"Bu, düşmanın fark etmesine yol açan şey.",It's a dead giveaway.,This is something that opens a door to the enemy's mind.
+66,0.1,Bana ne kadar şanslı olduğumu söyleme.,Don't tell me how lucky I am.,How lucky I am to have you.
+67,0.1,Benim karım kedileri sever.,My wife loves cats.,My mother'thyroids are very sensitive.
+68,0.1,Noel sadece birkaç gün uzaklıktadır.,Christmas is just a few days away.,Noel only stays away for a few days.
+69,0.1,Tom seçimi olmadığını söylüyor.,Tom says he has no choice.,He is accusing someone of not voting.
+70,0.1,Dikkatlice dinle ve tam olarak sana söylediğimi yap.,Listen carefully and do exactly what I tell you.,Listen carefully and tell me what was said.
+71,0.1,"Tom nahoş oluyor, değil mi?","Tom is being disagreeable, isn't he?",Isn't Tom blind?
+72,0.1,Tom'un onu yapmayı neden reddettiğini merak ediyorum.,I wonder why Tom refused to do that.,I am curious why Tom decided not to do it.
+73,0.1,Tom'un fikirlerinden bazıları iyiydi ama birçoğu iyi değildi.,"Some of Tom's ideas were good, but a lot of them weren't.","Tom thought some of his ideas were good, but a few were still better."
+74,0.1,Polis artık Tom'un Mary'yi öldürdüğüne inanmıyor.,The police no longer believe that Tom murdered Mary.,The police no longer believe that they killed Mary.
+75,0.1,Tom üç düzine yumurta satın aldı.,Tom bought three dozen eggs.,Tom bought three round eggs.
+76,0.1,Onunla ilgili herhangi bir sorunumuz yoktu.,We never had any problems with it.,There was no problem concerning him.
+77,0.1,Tom bir arı tarafından sokuldu.,Tom was stung by a bee.,Tom was elected by a group of people.
+78,0.1,Bana sadece bir dakika izin verir misiniz?,Will you excuse me for just one minute?,Do you only want permission for one minute?
+79,0.1,Bizi hatırlıyor musun?,Do you remember us?,Do you remember us?
+80,0.1,Tom hırsı vardır.,Tom has ambition.,Tom is rich.
+81,0.1,Buraya gelerek büyük bir risk alıyorsun.,You're taking a big risk coming here.,You're taking a big risk by coming here.
+82,0.1,Bu yeşil şey nedir?,What's this green stuff?,What is this green thing?
+83,0.1,"Tom, Mary'nin John'ın onu yapmasına yardım etmek zorunda olduğunu fark etti.",Tom realized Mary had to help John do that.,Tom noticed that Mary needed help with John's work.
+84,0.1,Tom'da evimin anahtarı var.,Tom has a key to my house.,"In Tom's house, there is a key."
+85,0.1,Bana bağırmayı kes.,Stop yelling at me.,Leave me alone.
+86,0.1,Onlar bütün gün çalıştıktan sonra oldukça yorgundu.,They were pretty tired after having worked all day.,They looked quite exhausted after working all day.
+87,0.1,Hepiniz o şekilde mi hissediyorsunuz?,Do you all feel that way?,Are you breathing in this way?
+88,0.1,Ne olduğu hakkında hiç kimseye anlatmamam lazım.,I'm not supposed to tell anybody about what happened.,I need to know something about nobody.
+89,0.1,Sadece bizi yalnız bırak.,Just leave us alone.,Leave us alone.
+90,0.1,O nadiren sözünü tutmaz.,He seldom breaks his promise.,Protect your interests.
+91,0.1,Onu mutlaka yapacağım.,I'll do that without fail.,I must do it.
+92,0.1,Onun annesi bir mektup yazıyor.,Her mother is writing a letter.,She is writing a letter to her mother.
+93,0.1,"Tom'un bunu yaptığını görmedin, değil mi?","You didn't see Tom do that, did you?",Did you see what Tom did?
+94,0.1,Tom'un gerçeği söylediğine seni inandıran neydi?,What made you believe Tom was telling the truth?,What was the real reason behind Tom's statement?
+95,0.1,Tom muhtemelen hâlâ uyanıktır.,Tom is probably still awake.,Tom probably woke up.
+96,0.1,Tom sıçrayarak uyandı.,Tom woke with a start.,Tom danced with his friends.
+97,0.1,İkimiz de konsere gittik.,We both went to the concert.,We all danced together.
+98,0.1,Belki Tom'la konuşabilirsin.,Maybe you could talk to Tom.,Perhaps you can speak to him too.
+99,0.1,Tom'la konuşmak için gideceğim.,I'll go and talk to Tom.,I will come with you.
+100,0.1,Aslında onu Tom'la tartıştım.,I've actually discussed that with Tom.,I argued with Tom in Asli.
+1,0.7,11 saniyede 100 metre koştu.,He ran 100 meters in 11 seconds flat.,He ran 100 meters in 11 seconds.
+2,0.7,Allah aşkına o nedir?,What on earth is it?,What is love in Allah'in eyes?
+3,0.7,Burada park edebilir miyim?,Can I park here?,Can I have a seat here?
+4,0.7,Tom'un yeni kız arkadaşı oldukça çekicidir.,Tom's new girlfriend is quite attractive.,Tom is very close to his new baby brother.
+5,0.7,Bir karar vermem lazım.,I need to make a decision.,I must make a decision.
+6,0.7,Boston'u da ziyaret ettim.,"I've visited Boston, too.",I have also visited Boston.
+7,0.7,Tom Mary'nin mutlu olduğunu söyledi.,Tom said Mary was happy.,Tom said that Mary was happy.
+8,0.7,Kilo aldın.,You've put on weight.,I bought a kilo.
+9,0.7,"Tom Jackson, 2013'te yeniden belediye başkanı seçildi.",Tom Jackson was re-elected mayor in 2013.,"Tom Jackson, in 2013, was again elected as a mayor."
+10,0.7,Şiiri tekrar oku.,Read the poem again.,Listen again.
+11,0.7,Tom nereye park etmesi gerektiğini bilmiyor.,Tom doesn't know where he should park.,Tom doesn't know that he's going to the park.
+12,0.7,Tom bana bir Kanadalı ile evli olduğunu söyledi.,Tom told me he was married to a Canadian.,Tom told me that he was married to a Turkish man.
+13,0.7,"Dışarıda hava soğuk olduğu için, paltonu giysen iyi olur.","Since it's cold outside, you'd better put your overcoat on.",The coat is suitable for cold weather outside.
+14,0.7,Tom on üç gün hastaneye yatırıldı.,Tom was hospitalized for 13 days.,Tom has visited the hospital three times.
+15,0.7,Biz henüz güvende değiliz.,We're not safe yet.,We are not afraid anymore.
+16,0.7,Birkaç saat içinde orada olacağım.,I'll be there in a couple of hours.,I will be there for about an hour.
+17,0.7,Mükemmel olduğumu asla söylemedim.,I never claimed I was perfect.,I didn't say anything different.
+18,0.7,Bu müstehcen.,This is obscene.,This masterpiece.
+19,0.7,Oldukça yeni.,It's pretty new.,It's quite new.
+20,0.7,O ne kadar mükemmel?,How perfect is that?,How much does it cost?
+21,0.7,Tom baygınlık hissetmeye başladı.,Tom began to feel faint.,Tom felt a sense of suspicion.
+22,0.7,Tom'la tokalaşmış mıydın?,Did you shake Tom's hand?,Were you smoking in the hall?
+23,0.7,Tom neredeyse hiç çikolata almaz.,Tom almost never buys chocolate.,Tom barely passed without any chocolate.
+24,0.7,Tom şimdi tamamen farklı görünüyor.,Tom looks completely different now.,Tom looks completely different now.
+25,0.7,Sana ödeme yapamam.,I can't pay you.,I don't have the money to give.
+26,0.7,Bu paketin kimden olduğunu merak ediyorum.,I wonder who this package is from.,I am curious about who sent this package.
+27,0.7,Benimle oynuyor musun?,Are you playing with me?,Are you planning to dance with me?
+28,0.7,Yapmak istediğim son şey sana zarar vermek.,The last thing I want to do is hurt you.,I wanted to do something to harm you.
+29,0.7,Avcı silaha cephane koydu.,The hunter put ammunition in the gun.,I am hiding in the owl' end.
+30,0.7,Tom Mary'nin hayal kırıklığına uğramış gibi göründüğünü söyledi.,Tom said that Mary seemed disappointed.,Tom expressed regret to Mary for misunderstanding her feelings.
+31,0.7,"Tom, anahtarları masanın üzerine attı.",Tom tossed the keys on the table.,Tom threw the keys onto the table.
+32,0.7,Bu fikir hiç aklıma yatmıyor.,I don't like that idea at all.,This idea sleeps undisturbed.
+33,0.7,"Tom, Mary'nin şoförüdür.",Tom is Mary's chauffeur.,Tom drives Mary's car.
+34,0.7,Görünüşe göre Tom hala hayatta.,"Apparently, Tom is still alive.","Based on how he looks, Tom is still alive."
+35,0.7,Tom'a bunu yapamadığımı söyledim.,I told Tom that I couldn't do that.,I said I couldn't do this to Tom.
+36,0.7,Yarın eve döneceğim.,I'll return home tomorrow.,I will be absent tomorrow evening.
+37,0.7,Avrupa'da bir sürü farklı insan var.,There are a lot of different people in Europe.,There is a different person in Europe.
+38,0.7,Tom bana Mary'nin alaycı olduğunu düşündüğünü söyledi.,Tom told me that he thought Mary was being sarcastic.,Tom told me that Mary was lying.
+39,0.7,Eve geri git.,Go back home.,Return
+40,0.7,Buna inanan tek kişi Tom değildi.,Tom wasn't the only one who believed that.,"To someone who bought this, Tom was not alone."
+41,0.7,Bence hem Tom hem de Mary askıya alındı.,I think both Tom and Mary have been suspended.,Both Tom and Mary bought a cart.
+42,0.7,Tom daha iyi görünüyor.,Tom is looking better.,Tom looks better.
+43,0.7,Tom her yemekten sonra dişlerini fırçalar.,Tom brushes his teeth after every meal.,"After every meal, Tom brushes his teeth."
+44,0.7,Ben her sabah duş alırım.,I take a shower every morning.,I have my face washed every morning.
+45,0.7,Hala Boston'da çalışıyor musun?,Do you still work in Boston?,Are you working in Boston right now?
+46,0.7,Bütün öğleden sonra dışarıda olacağım.,I'll be out all afternoon.,I will stay outside until the sun sets.
+47,0.7,Çocuk orada.,The boy is over there.,Children are here.
+48,0.7,Beni fark ettiğin için teşekkür ederim.,Thank you for seeing me.,I thank you for noticing.
+49,0.7,Ben her zaman çayıma bir kaşık dolusu bal eklerim.,I always add a spoonful of honey to my tea.,I always hold a spoon for tea.
+50,0.7,"Evet, aslında öyle söyledi.","Yes, he actually said that.","Yes, exactly as he said."
+51,0.7,Ekibimiz şaşırtıcı.,Our team is amazing.,Our district is troubled.
+52,0.7,O iyi bir doktor.,He is a good doctor.,A good doctor.
+53,0.7,O soruları nazikçe cevapladı.,He kindly answered questions.,He answered the questions indifferently.
+54,0.7,O günü hatırlıyorum.,I remember that day.,I am remembering today.
+55,0.7,Toplantı bir saat sürdü.,The meeting lasted one hour.,An appointment was scheduled for an hour.
+56,0.7,"Bazı idealler uğrunda ölmeye değer, değil mi, Tom?","Some ideals are worth dying for, aren't they, Tom?","Tom, is it not valuable for some ideals to die for?"
+57,0.7,Bir yüzme kulübüne üyeyim.,I belong to a swimming club.,Playing in a water sports team.
+58,0.7,Tom Mary'nin gerçekten sıkışmış olduğunu düşünüyor.,Tom thinks Mary is really stuck up.,Tom is really concerned about what happened to her.
+59,0.7,Sanki sıcaklamış gibi görünüyorsun.,You look like you're hot.,You look as if you're blushing.
+60,0.7,"Eğer bir hata bulursan, lütfen bir yorum bırak.","If you find a mistake, please leave a comment.","If you spot an error, please refrain from commenting."
+61,0.7,"Tamam, bana şans dileyin.","OK, wish me luck.","Alright, good luck."
+62,0.7,Bu kazaktan hoşlanıyorum. Sanırım onu satın alacağım.,I like this sweater. I think I'll buy it.,I love this gift. I'll buy it.
+63,0.7,Sanırım birbirimize yardım edebiliriz.,I think we can help each other.,We can help each other.
+64,0.7,Adam çocuğu elinden tuttu.,The man took the boy by the hand.,The man fell into the cat.
+65,0.7,"Bu, düşmanın fark etmesine yol açan şey.",It's a dead giveaway.,This is something that opens a door to the enemy's perception.
+66,0.7,Bana ne kadar şanslı olduğumu söyleme.,Don't tell me how lucky I am.,"""How much luckier have I become?"""
+67,0.7,Benim karım kedileri sever.,My wife loves cats.,My mother hates cats.
+68,0.7,Noel sadece birkaç gün uzaklıktadır.,Christmas is just a few days away.,Noel is only away for a few days.
+69,0.7,Tom seçimi olmadığını söylüyor.,Tom says he has no choice.,"""He is accusing himself of not voting."""
+70,0.7,Dikkatlice dinle ve tam olarak sana söylediğimi yap.,Listen carefully and do exactly what I tell you.,Listen carefully and tell me what was said.
+71,0.7,"Tom nahoş oluyor, değil mi?","Tom is being disagreeable, isn't he?",Isn't Tom blind?
+72,0.7,Tom'un onu yapmayı neden reddettiğini merak ediyorum.,I wonder why Tom refused to do that.,I am curious why Tom decided not to do it.
+73,0.7,Tom'un fikirlerinden bazıları iyiydi ama birçoğu iyi değildi.,"Some of Tom's ideas were good, but a lot of them weren't.","Tom thought some of his ideas were good, but a few were still quite good."
+74,0.7,Polis artık Tom'un Mary'yi öldürdüğüne inanmıyor.,The police no longer believe that Tom murdered Mary.,Police no longer believe that Tom killed Mary.
+75,0.7,Tom üç düzine yumurta satın aldı.,Tom bought three dozen eggs.,Tom bought a triple yolk egg.
+76,0.7,Onunla ilgili herhangi bir sorunumuz yoktu.,We never had any problems with it.,They had no problems concerning him.
+77,0.7,Tom bir arı tarafından sokuldu.,Tom was stung by a bee.,A drunk man was brought in by a group of bees.
+78,0.7,Bana sadece bir dakika izin verir misiniz?,Will you excuse me for just one minute?,May I have permission to stay for just one minute?
+79,0.7,Bizi hatırlıyor musun?,Do you remember us?,Do you remember us?
+80,0.7,Tom hırsı vardır.,Tom has ambition.,Tom is wealthy.
+81,0.7,Buraya gelerek büyük bir risk alıyorsun.,You're taking a big risk coming here.,You're taking a big risk by coming here.
+82,0.7,Bu yeşil şey nedir?,What's this green stuff?,This green thing is what?
+83,0.7,"Tom, Mary'nin John'ın onu yapmasına yardım etmek zorunda olduğunu fark etti.",Tom realized Mary had to help John do that.,Tom noticed that Mary needed help with John's work.
+84,0.7,Tom'da evimin anahtarı var.,Tom has a key to my house.,"In Tom's house, there is a key."
+85,0.7,Bana bağırmayı kes.,Stop yelling at me.,I surrender.
+86,0.7,Onlar bütün gün çalıştıktan sonra oldukça yorgundu.,They were pretty tired after having worked all day.,They looked quite exhausted after working all day.
+87,0.7,Hepiniz o şekilde mi hissediyorsunuz?,Do you all feel that way?,Do you feel the same way now?
+88,0.7,Ne olduğu hakkında hiç kimseye anlatmamam lazım.,I'm not supposed to tell anybody about what happened.,I need to know what' endangers no one.
+89,0.7,Sadece bizi yalnız bırak.,Just leave us alone.,Just leave us alone.
+90,0.7,O nadiren sözünü tutmaz.,He seldom breaks his promise.,"""Protect your interests."""
+91,0.7,Onu mutlaka yapacağım.,I'll do that without fail.,I must do it.
+92,0.7,Onun annesi bir mektup yazıyor.,Her mother is writing a letter.,She is writing a letter to her mother.
+93,0.7,"Tom'un bunu yaptığını görmedin, değil mi?","You didn't see Tom do that, did you?",Do I not see what Tom has done?
+94,0.7,Tom'un gerçeği söylediğine seni inandıran neydi?,What made you believe Tom was telling the truth?,What was the purpose of Tom's intention?
+95,0.7,Tom muhtemelen hâlâ uyanıktır.,Tom is probably still awake.,Tom probably woke up.
+96,0.7,Tom sıçrayarak uyandı.,Tom woke with a start.,Tom danced with his friends.
+97,0.7,İkimiz de konsere gittik.,We both went to the concert.,Both of us have been consumed.
+98,0.7,Belki Tom'la konuşabilirsin.,Maybe you could talk to Tom.,Perhaps you can speak to him too.
+99,0.7,Tom'la konuşmak için gideceğim.,I'll go and talk to Tom.,I will go with you.
+100,0.7,Aslında onu Tom'la tartıştım.,I've actually discussed that with Tom.,"Despite that, I argued with Tom."
+1,1.2,11 saniyede 100 metre koştu.,He ran 100 meters in 11 seconds flat.,Broke the 100-meter record in 11 seconds.
+2,1.2,Allah aşkına o nedir?,What on earth is it?,Why are you in love with Allah?
+3,1.2,Burada park edebilir miyim?,Can I park here?,"""Can I have a seat here?"""
+4,1.2,Tom'un yeni kız arkadaşı oldukça çekicidir.,Tom's new girlfriend is quite attractive.,Tom is very close to his new boyfriend.
+5,1.2,Bir karar vermem lazım.,I need to make a decision.,I must make a decision.
+6,1.2,Boston'u da ziyaret ettim.,"I've visited Boston, too.",I have also visited Boston.
+7,1.2,Tom Mary'nin mutlu olduğunu söyledi.,Tom said Mary was happy.,Tom said that Mary was happy.
+8,1.2,Kilo aldın.,You've put on weight.,You bought a kilogram.
+9,1.2,"Tom Jackson, 2013'te yeniden belediye başkanı seçildi.",Tom Jackson was re-elected mayor in 2013.,"Tom Jackson, in 2013 elected again as mayor of a municipality."
+10,1.2,Şiiri tekrar oku.,Read the poem again.,"""Read again."""
+11,1.2,Tom nereye park etmesi gerektiğini bilmiyor.,Tom doesn't know where he should park.,Tom doesn't know that he's going to the park.
+12,1.2,Tom bana bir Kanadalı ile evli olduğunu söyledi.,Tom told me he was married to a Canadian.,Tom told you that he is married to a Turkish man.
+13,1.2,"Dışarıda hava soğuk olduğu için, paltonu giysen iyi olur.","Since it's cold outside, you'd better put your overcoat on.","""For the sake of the cold outside, the scarf is useful."""
+14,1.2,Tom on üç gün hastaneye yatırıldı.,Tom was hospitalized for 13 days.,Tom has visited the hospital three times.
+15,1.2,Biz henüz güvende değiliz.,We're not safe yet.,We are not afraid anymore.
+16,1.2,Birkaç saat içinde orada olacağım.,I'll be there in a couple of hours.,"""I might be living here for about an hour."""
+17,1.2,Mükemmel olduğumu asla söylemedim.,I never claimed I was perfect.,I didn't say anything different.
+18,1.2,Bu müstehcen.,This is obscene.,That musician.
+19,1.2,Oldukça yeni.,It's pretty new.,Rather new.
+20,1.2,O ne kadar mükemmel?,How perfect is that?,How much money do you have?
+21,1.2,Tom baygınlık hissetmeye başladı.,Tom began to feel faint.,Tom felt a sense of suspicion.
+22,1.2,Tom'la tokalaşmış mıydın?,Did you shake Tom's hand?,Were you smoking with Tom?
+23,1.2,Tom neredeyse hiç çikolata almaz.,Tom almost never buys chocolate.,Tom barely passed without any chocolate.
+24,1.2,Tom şimdi tamamen farklı görünüyor.,Tom looks completely different now.,Tom looks quite different now.
+25,1.2,Sana ödeme yapamam.,I can't pay you.,I don't have the money to give you.
+26,1.2,Bu paketin kimden olduğunu merak ediyorum.,I wonder who this package is from.,I am curious about who sent this package.
+27,1.2,Benimle oynuyor musun?,Are you playing with me?,Are you planning to dance with me?
+28,1.2,Yapmak istediğim son şey sana zarar vermek.,The last thing I want to do is hurt you.,I intended to do something that would cause harm to you.
+29,1.2,Avcı silaha cephane koydu.,The hunter put ammunition in the gun.,"""The hunter stood in the fox's trail."""
+30,1.2,Tom Mary'nin hayal kırıklığına uğramış gibi göründüğünü söyledi.,Tom said that Mary seemed disappointed.,Tom expressed regret that he had learned of Mary's untimely death.
+31,1.2,"Tom, anahtarları masanın üzerine attı.",Tom tossed the keys on the table.,Tom threw the keys onto the table.
+32,1.2,Bu fikir hiç aklıma yatmıyor.,I don't like that idea at all.,This idea is not beyond reason.
+33,1.2,"Tom, Mary'nin şoförüdür.",Tom is Mary's chauffeur.,Tom drives Mary's car.
+34,1.2,Görünüşe göre Tom hala hayatta.,"Apparently, Tom is still alive.",Under Tom'thumb's perspective.
+35,1.2,Tom'a bunu yapamadığımı söyledim.,I told Tom that I couldn't do that.,I said that I couldn't do this to Tom.
+36,1.2,Yarın eve döneceğim.,I'll return home tomorrow.,I will work tomorrow night.
+37,1.2,Avrupa'da bir sürü farklı insan var.,There are a lot of different people in Europe.,There is a different person in Europe.
+38,1.2,Tom bana Mary'nin alaycı olduğunu düşündüğünü söyledi.,Tom told me that he thought Mary was being sarcastic.,Tom told me that Mary was a suspect.
+39,1.2,Eve geri git.,Go back home.,Come back
+40,1.2,Buna inanan tek kişi Tom değildi.,Tom wasn't the only one who believed that.,He didn't buy anything for Tom.
+41,1.2,Bence hem Tom hem de Mary askıya alındı.,I think both Tom and Mary have been suspended.,Someone both Tom and Mary took a carton.
+42,1.2,Tom daha iyi görünüyor.,Tom is looking better.,Tom looks more handsome.
+43,1.2,Tom her yemekten sonra dişlerini fırçalar.,Tom brushes his teeth after every meal.,"After every meal, Tom washes his hands."
+44,1.2,Ben her sabah duş alırım.,I take a shower every morning.,I have always brushed my teeth.
+45,1.2,Hala Boston'da çalışıyor musun?,Do you still work in Boston?,Are you working in Boston right now?
+46,1.2,Bütün öğleden sonra dışarıda olacağım.,I'll be out all afternoon.,I will inevitably leave outside.
+47,1.2,Çocuk orada.,The boy is over there.,Child at home.
+48,1.2,Beni fark ettiğin için teşekkür ederim.,Thank you for seeing me.,I thank you for noticing.
+49,1.2,Ben her zaman çayıma bir kaşık dolusu bal eklerim.,I always add a spoonful of honey to my tea.,I always have a spoon for tea.
+50,1.2,"Evet, aslında öyle söyledi.","Yes, he actually said that.","Yes, he said that."
+51,1.2,Ekibimiz şaşırtıcı.,Our team is amazing.,We are disturbed.
+52,1.2,O iyi bir doktor.,He is a good doctor.,A good doctor.
+53,1.2,O soruları nazikçe cevapladı.,He kindly answered questions.,She answered the questions indifferently.
+54,1.2,O günü hatırlıyorum.,I remember that day.,I am remembering today.
+55,1.2,Toplantı bir saat sürdü.,The meeting lasted one hour.,Meeting scheduled for one o'clock.
+56,1.2,"Bazı idealler uğrunda ölmeye değer, değil mi, Tom?","Some ideals are worth dying for, aren't they, Tom?","""Tom, don't kill yourself for some ideas, is that what you're doing?"""
+57,1.2,Bir yüzme kulübüne üyeyim.,I belong to a swimming club.,A sailing club membership.
+58,1.2,Tom Mary'nin gerçekten sıkışmış olduğunu düşünüyor.,Tom thinks Mary is really stuck up.,John thinks that Tom really got hurt.
+59,1.2,Sanki sıcaklamış gibi görünüyorsun.,You look like you're hot.,You seem to be feeling cold.
+60,1.2,"Eğer bir hata bulursan, lütfen bir yorum bırak.","If you find a mistake, please leave a comment.","If you notice a mistake, please refrain from commenting."
+61,1.2,"Tamam, bana şans dileyin.","OK, wish me luck.","Alright, good luck."
+62,1.2,Bu kazaktan hoşlanıyorum. Sanırım onu satın alacağım.,I like this sweater. I think I'll buy it.,"I love him, I intend to buy him."
+63,1.2,Sanırım birbirimize yardım edebiliriz.,I think we can help each other.,I can contribute to our community.
+64,1.2,Adam çocuğu elinden tuttu.,The man took the boy by the hand.,A man has caught a little dog.
+65,1.2,"Bu, düşmanın fark etmesine yol açan şey.",It's a dead giveaway.,This is something that opens a door to the enemy's feeling.
+66,1.2,Bana ne kadar şanslı olduğumu söyleme.,Don't tell me how lucky I am.,Tell me how lucky I am.
+67,1.2,Benim karım kedileri sever.,My wife loves cats.,I love watching birds with my wife.
+68,1.2,Noel sadece birkaç gün uzaklıktadır.,Christmas is just a few days away.,Noel is only away for a few days.
+69,1.2,Tom seçimi olmadığını söylüyor.,Tom says he has no choice.,He's not saying anything about not voting.
+70,1.2,Dikkatlice dinle ve tam olarak sana söylediğimi yap.,Listen carefully and do exactly what I tell you.,Listen carefully and tell me what you heard.
+71,1.2,"Tom nahoş oluyor, değil mi?","Tom is being disagreeable, isn't he?",Isn't Tom blind?
+72,1.2,Tom'un onu yapmayı neden reddettiğini merak ediyorum.,I wonder why Tom refused to do that.,I am curious about why Tom decided to skip it.
+73,1.2,Tom'un fikirlerinden bazıları iyiydi ama birçoğu iyi değildi.,"Some of Tom's ideas were good, but a lot of them weren't.","Some of Tom's ideas were good, but a few were even better."
+74,1.2,Polis artık Tom'un Mary'yi öldürdüğüne inanmıyor.,The police no longer believe that Tom murdered Mary.,Police no longer claim to have killed Mary.
+75,1.2,Tom üç düzine yumurta satın aldı.,Tom bought three dozen eggs.,Tom bought a three-egg omelet.
+76,1.2,Onunla ilgili herhangi bir sorunumuz yoktu.,We never had any problems with it.,They had no problems concerning him.
+77,1.2,Tom bir arı tarafından sokuldu.,Tom was stung by a bee.,An apple was dropped by Tom.
+78,1.2,Bana sadece bir dakika izin verir misiniz?,Will you excuse me for just one minute?,Please give me permission for just one minute.
+79,1.2,Bizi hatırlıyor musun?,Do you remember us?,Do you remember?
+80,1.2,Tom hırsı vardır.,Tom has ambition.,Tom is wealthy.
+81,1.2,Buraya gelerek büyük bir risk alıyorsun.,You're taking a big risk coming here.,Please come over here so that you can take a big risk.
+82,1.2,Bu yeşil şey nedir?,What's this green stuff?,This green thing what is it?
+83,1.2,"Tom, Mary'nin John'ın onu yapmasına yardım etmek zorunda olduğunu fark etti.",Tom realized Mary had to help John do that.,Tom noticed that Mary needed help with John's work.
+84,1.2,Tom'da evimin anahtarı var.,Tom has a key to my house.,The sentence translates to: Tom has the key to the house.
+85,1.2,Bana bağırmayı kes.,Stop yelling at me.,Command me not to fight.
+86,1.2,Onlar bütün gün çalıştıktan sonra oldukça yorgundu.,They were pretty tired after having worked all day.,They looked very tired after working all day.
+87,1.2,Hepiniz o şekilde mi hissediyorsunuz?,Do you all feel that way?,Are you flirting with him in that way?
+88,1.2,Ne olduğu hakkında hiç kimseye anlatmamam lazım.,I'm not supposed to tell anybody about what happened.,I need someone to explain this to me.
+89,1.2,Sadece bizi yalnız bırak.,Just leave us alone.,Only leave us alone.
+90,1.2,O nadiren sözünü tutmaz.,He seldom breaks his promise.,Guard the treasure.
+91,1.2,Onu mutlaka yapacağım.,I'll do that without fail.,I must do it.
+92,1.2,Onun annesi bir mektup yazıyor.,Her mother is writing a letter.,"""He writes a letter to his mother."""
+93,1.2,"Tom'un bunu yaptığını görmedin, değil mi?","You didn't see Tom do that, did you?","""Do I see what Tom did?"""
+94,1.2,Tom'un gerçeği söylediğine seni inandıran neydi?,What made you believe Tom was telling the truth?,What is it that you desire most in Tom's regard?
+95,1.2,Tom muhtemelen hâlâ uyanıktır.,Tom is probably still awake.,Tom probably still sleeps.
+96,1.2,Tom sıçrayarak uyandı.,Tom woke with a start.,Tom laughed with his friends.
+97,1.2,İkimiz de konsere gittik.,We both went to the concert.,Both of us arrived together.
+98,1.2,Belki Tom'la konuşabilirsin.,Maybe you could talk to Tom.,"""Maybe they can talk to Tom too."""
+99,1.2,Tom'la konuşmak için gideceğim.,I'll go and talk to Tom.,I will go there to talk.
+100,1.2,Aslında onu Tom'la tartıştım.,I've actually discussed that with Tom.,"In spite of that, I argued with Tom."
